@@ -88,7 +88,7 @@
     <div class="wrap">
       <section id="about" aria-labelledby="about-heading">
         <h2 id="about-heading">About</h2>
-        <p class="prose">I am a computer science undergraduate at the Department of Mathematics and Informatics, Faculty of Sciences (PMF), University of Novi Sad. I work on efficient ML and GPU computing, writing custom CUDA kernels for training and inference. I also work on ML compilers, and I am interested in reinforcement learning and computer vision. This site collects that work for research internship applications.</p>
+        <p class="prose">I am a computer science undergraduate at the Department of Mathematics and Informatics, Faculty of Sciences (PMF), University of Novi Sad. I work on efficient ML and GPU computing, writing custom CUDA kernels for training and inference. I also work on ML compilers, and I am interested in reinforcement learning and computer vision. I am looking for research internships in efficient ML, GPU computing and ML compilers.</p>
       </section>
 
       <section id="education" aria-labelledby="education-heading">
@@ -137,7 +137,6 @@
 
       <section id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Selected projects</h2>
-        <p class="lede">Measurements below are taken from each repository's README.</p>
         <div class="cards">
           <article class="card">
             <div class="card-figure">
@@ -173,7 +172,7 @@
               <h3><a href="https://github.com/damnilo/Mini-ML-Compiler">Mini ML Compiler</a></h3>
               <p class="stack">Python, torch.fx, NVRTC, CUDA</p>
               <p>A compiler for a fixed set of Transformer subgraphs. A PyTorch function is traced with torch.fx, lowered to a typed SSA graph, fused, and emitted as CUDA C++ that NVRTC compiles at run time.</p>
-              <p class="result">The reference interpreter matches PyTorch within 1e-5 absolute and relative on FP32. The CUDA path is tested against PyTorch within 1e-4. Matmul is not emitted as CUDA, and the README makes no speed claim.</p>
+              <p class="result">The reference interpreter matches PyTorch within 1e-5 absolute and relative on FP32. The CUDA path is tested against PyTorch within 1e-4. Matmul is not emitted as CUDA.</p>
               <p class="repo"><a href="https://github.com/damnilo/Mini-ML-Compiler">damnilo/Mini-ML-Compiler</a></p>
             </div>
           </article>
