@@ -224,10 +224,8 @@ h1 {
   overflow-wrap: anywhere;
 }
 
-/* 200×200 source. A 140px circle at scale(200/140) paints the file at
-   native size (no upscale) and crops the people standing at either edge.
-   transform-origin keeps his face in the circle and drops the shoulder
-   on the right. */
+/* 200×200 source in a 140px circle. scale(1.65) around the face (50% 23%)
+   centers him and keeps the people at the left and right edges outside. */
 .portrait {
   position: relative;
   width: 140px;
@@ -247,9 +245,9 @@ h1 {
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: center center;
-  transform: scale(1.4286);
-  transform-origin: 33.3% 23.3%;
+  object-position: center 36%;
+  transform: scale(1.65);
+  transform-origin: center 23.3%;
 }
 
 .initials {
