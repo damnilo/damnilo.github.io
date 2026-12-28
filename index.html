@@ -77,6 +77,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#opensource">Open source</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -88,7 +89,7 @@
     <div class="wrap">
       <section id="about" aria-labelledby="about-heading">
         <h2 id="about-heading">About</h2>
-        <p class="prose">I am a computer science undergraduate at the Department of Mathematics and Informatics, Faculty of Sciences (PMF), University of Novi Sad. I work on efficient ML and GPU computing, writing custom CUDA kernels for training and inference. I also work on ML compilers, and I am interested in reinforcement learning and computer vision. I am looking for research internships in efficient ML, GPU computing and ML compilers.</p>
+        <p class="prose">I am a computer science undergraduate at the Department of Mathematics and Informatics, Faculty of Sciences (PMF), University of Novi Sad. I work on efficient ML and GPU computing, writing custom CUDA kernels for training and inference. I also work on ML compilers, and I am interested in reinforcement learning and computer vision. I am looking for research and engineering internships in efficient ML, GPU computing, and ML compilers.</p>
       </section>
 
       <section id="education" aria-labelledby="education-heading">
@@ -115,12 +116,13 @@
               <h3>Python Backend Intern</h3>
               <p class="org">EPAM Systems</p>
             </div>
-            <p class="when"><time datetime="2026-10">October 2026</time> – present</p>
+            <p class="when"><time datetime="2026-10">October 2026</time> – <time datetime="2026-12">December 2026</time></p>
           </header>
           <ul>
-            <li>Lead a 5-person Scrum team building a serverless restaurant-chain backend (Python, AWS Syndicate, Lambda, API Gateway, DynamoDB, Cognito, IAM). Bootstrapped the project, manage GitLab merges and code reviews, led the Sprint 1 demo, and kicked off Sprint 2.</li>
-            <li>Implemented Cognito/SES email-verified auth, HttpOnly/Secure refresh-cookie session management with token revocation and global sign-out, and role-based access control (Admin, Waiter, Customer, Visitor) with DynamoDB audit logging.</li>
-            <li>Added PII-free CloudWatch custom metrics and alarms for account lockouts and role/waiter-list failures, backed by automated unit and contract tests in GitLab CI.</li>
+            <li>Led a 5-person Scrum team building a serverless restaurant-chain backend (Python, AWS Lambda, API Gateway, DynamoDB, Cognito, IAM); bootstrapped the infrastructure, integrated feature branches, and reviewed code before merges.</li>
+            <li>Implemented Cognito/SES email-verified sign-up and sign-in, with refresh tokens in an HttpOnly/Secure cookie, token revocation, global sign-out, and automatic Customer/Waiter role assignment.</li>
+            <li>Built weekly reporting that captures finished reservations, aggregates staff performance, and compares locations, then emails CSV reports via SES.</li>
+            <li>Added PII-free CloudWatch metrics and alarms for failed role assignment and waiter-list changes, backed by automated unit and contract tests in GitLab CI.</li>
           </ul>
         </article>
         <article class="entry">
@@ -132,6 +134,30 @@
             </div>
           </header>
           <p class="fact">Solely built the Agibot A2 fisheye vision pipeline: motion-compensated ball detection, a BallNet CNN via ONNX/OpenCV, multi-hypothesis tracking, and bounce detection for automated scoring.</p>
+        </article>
+      </section>
+
+      <section id="opensource" aria-labelledby="opensource-heading">
+        <h2 id="opensource-heading">Open source contributions</h2>
+        <article class="entry">
+          <header class="entry-head">
+            <div>
+              <h3><a href="https://github.com/pytorch/pytorch/pull/211278">PyTorch — PR #211278</a></h3>
+              <p class="org">pytorch/pytorch</p>
+            </div>
+            <p class="when">Open · ready for maintainer review</p>
+          </header>
+          <p class="fact">Return NaN for floating-point median and nanmedian on an empty reduction dimension across CPU, CUDA, MPS, meta, autograd/forward-AD (with unbacked SymInt support), and Inductor lowering.</p>
+        </article>
+        <article class="entry">
+          <header class="entry-head">
+            <div>
+              <h3><a href="https://github.com/ggml-org/llama.cpp/pull/34699">llama.cpp — PR #34699</a></h3>
+              <p class="org">ggml-org/llama.cpp</p>
+            </div>
+            <p class="when">Open</p>
+          </header>
+          <p class="fact">Add BF16 support for the CUDA CLAMP operator, verified on a Tesla T4.</p>
         </article>
       </section>
 
@@ -226,7 +252,7 @@
           </div>
           <div>
             <dt>ML / systems</dt>
-            <dd>PyTorch, CUDA, cuBLAS, OpenMP, NumPy, OpenCV, MetaDrive, ONNX</dd>
+            <dd>PyTorch, CUDA, NVRTC, cuBLAS, OpenMP, NumPy, OpenCV, MetaDrive, ONNX</dd>
           </div>
           <div>
             <dt>Tools</dt>
